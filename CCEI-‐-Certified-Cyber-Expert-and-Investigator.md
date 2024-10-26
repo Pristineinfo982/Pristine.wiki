@@ -1,6 +1,6 @@
-****# Certified Cyber Expert and Investigator (CCEI) - Introduction ****
+# **Introduction -**
 
-**Certified Cyber Expert and Investigator **is highly developed cyber crime investigation course pioneered by [Pristine InfoSolutions](https://pristineinfo.com/) in India covering all major aspects of cyber crime investigation techniques in a real world and the various legal issues involved.
+**Certified Cyber Expert and Investigator** is highly developed cyber crime investigation course pioneered by [Pristine InfoSolutions](https://pristineinfo.com/) in India covering all major aspects of cyber crime investigation techniques in a real world and the various legal issues involved.
 
 **CCEI -** It is the most advanced computer forensics training presenting detailed methodological approach to cyber crime investigation and evidence analysis. It is a comprehensive course covering major investigation scenarios that enables students to acquire necessary hands-on experience on various cyber crime investigation techniques and standard forensic tools necessary to successfully carryout a cyber crime investigation leading to prosecution of perpetrators.
 
